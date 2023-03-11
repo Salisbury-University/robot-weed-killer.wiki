@@ -28,7 +28,7 @@ To install the current development build of the application (v 0.0.4):
 * Open Terminal/Command Prompt
 * Navigate from home to the github repository
    * Ensure the branch selected as __main__ by running: ```git branch``` ; if the current branch is not in __main__, run the following: ```git checkout main```
-   * Example command: ```cd ~/<cloned-repo-name>
+   * Example command: `cd ~/<cloned-repo-name>`
 * Navigate to the  __bt_controller__ folder
    * Once in the correct folder, run the command ```flutter run``` with an android device connected to your computer via USB.
       * If Flutter is not installed, please refer to the _flutter installation_ section of the wiki.
