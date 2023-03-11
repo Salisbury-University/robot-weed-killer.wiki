@@ -1,6 +1,6 @@
 # Welcome to the Weed Killer Robot wiki!
 
-#### Development Version 0.0.4
+### Development Version 0.0.4
 #### Created by Weed Killer Team: Zach Moore, Garrett Jolly, Dane Akers, Nick Krisulevicz, Emily Hitchcock
 
 -----
