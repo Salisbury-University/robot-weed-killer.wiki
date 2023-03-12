@@ -21,7 +21,7 @@ Take the following safety precautions when using this robot:
 ***
 
 
-### App Installation Instructions (Development Build)
+### App Installation Instructions (Development Build For Testing)
 
 To install the current development build of the application (v 0.0.4):
 * Use git clone to clone the repository (to receive further remote updates run: ```git pull origin main```
