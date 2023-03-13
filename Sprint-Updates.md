@@ -1,9 +1,9 @@
 ```
-# Autonomous Algorithm Updates
+#Autonomous Algorithm Updates
 ````
 
 ```
-# UI Updates
+#UI Updates
 ```
 
 ```
